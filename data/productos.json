@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1794945233596"
+    "updatedAt": "1795713354343"
   },
   "productos": [
     {
@@ -1563,7 +1563,7 @@
         "negra"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 20,
