@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152520654"
+    "updatedAt": "1796152621041"
   },
   "productos": [
     {
@@ -463,7 +463,7 @@
         "varios"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 8,
