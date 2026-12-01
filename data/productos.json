@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152621041"
+    "updatedAt": "1796152663432"
   },
   "productos": [
     {
@@ -476,7 +476,7 @@
       "categoria": "Accesorios",
       "subcategoria": "Cabello",
       "nombre": "Banda para Cabello",
-      "precio": 10,
+      "precio": 8,
       "colores": "Varios",
       "imagenes": [
         "assets/productos/uploads/acc-006-1794615967552-1.jpeg",
@@ -502,7 +502,7 @@
         "varios"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 6,
