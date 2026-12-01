@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152983102"
+    "updatedAt": "1796153025458"
   },
   "productos": [
     {
@@ -999,7 +999,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 32,
