@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152342643"
+    "updatedAt": "1796152397015"
   },
   "productos": [
     {
@@ -1089,7 +1089,7 @@
       "categoria": "Pijamas",
       "subcategoria": "Tallas disponibles: L y XL",
       "nombre": "Pijama Vestido",
-      "precio": 10,
+      "precio": 6,
       "colores": "Según disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/pij-007-1786994349874-2.jpeg",
@@ -1112,7 +1112,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 6,
