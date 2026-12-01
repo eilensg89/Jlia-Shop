@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796151856820"
+    "updatedAt": "1796151892141"
   },
   "productos": [
     {
@@ -858,7 +858,7 @@
         "amarillo"
       ],
       "promocion": {
-        "activa": false,
+        "activa": true,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 26,
