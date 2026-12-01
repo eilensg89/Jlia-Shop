@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152471964"
+    "updatedAt": "1796152491742"
   },
   "productos": [
     {
@@ -2799,38 +2799,6 @@
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 35,
-        "etiqueta": "OFERTA"
-      }
-    },
-    {
-      "codigo": "BLU-006",
-      "carpeta": "BLU-006",
-      "categoria": "Blusas",
-      "subcategoria": "Talla disponibles M",
-      "nombre": "Top",
-      "precio": 25,
-      "colores": "Negro",
-      "imagenes": [
-        "assets/productos/uploads/blu-006-1794615767061-1.png"
-      ],
-      "destacado": false,
-      "estado": "Activo",
-      "descripcion": "Consulta por WhatsApp la disponibilidad actual de colores, tallas y modelos.",
-      "palabrasClave": [
-        "blusas",
-        "top",
-        "talla disponibles m",
-        "blusa",
-        "tops",
-        "talla",
-        "disponibles",
-        "negro"
-      ],
-      "promocion": {
-        "activa": true,
-        "tipo": "precio",
-        "descuento": 0,
-        "precioOferta": 20,
         "etiqueta": "OFERTA"
       }
     },
