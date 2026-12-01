@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152013527"
+    "updatedAt": "1796152070457"
   },
   "productos": [
     {
@@ -1722,8 +1722,7 @@
       "precio": 25,
       "colores": "Negro y blanco",
       "imagenes": [
-        "assets/productos/uploads/con-069-1788141848039-1.png",
-        "assets/productos/uploads/con-069-1788141848039-2.png"
+        "assets/productos/uploads/con-069-1788141848039-1.png"
       ],
       "destacado": false,
       "estado": "Activo",
@@ -1745,7 +1744,7 @@
         "disponibles:l"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 20,
