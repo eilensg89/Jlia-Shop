@@ -12,7 +12,7 @@
     "grupoWhatsapp": "https://chat.whatsapp.com/Hron3pNPIO958GOhBiG8fI?s=sh&p=i&mlu=0&ilr=0"
   },
   "anuncio": {
-    "activo": true,
+    "activo": false,
     "texto": "🛍️ ¡OFERTAS DE BLACK FRIDAY! 🖤🔥",
     "boton": "Aprovéchalos aquí",
     "enlace": "whatsapp"
