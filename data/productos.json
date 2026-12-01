@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796152871415"
+    "updatedAt": "1796152902705"
   },
   "productos": [
     {
@@ -2148,7 +2148,7 @@
       "categoria": "Conjuntos de Leggings",
       "subcategoria": "Talla única S/M",
       "nombre": "Conjunto de leggings",
-      "precio": 40,
+      "precio": 38,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-093-1791751020784-1.jpeg"
@@ -2168,7 +2168,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 36,
