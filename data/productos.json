@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796153149940"
+    "updatedAt": "1796153178567"
   },
   "productos": [
     {
@@ -1351,7 +1351,7 @@
         "tallas disponibles: s este modelo corre pequeño: s equivale aproximadamente a xs m equivale aproximadamente a s"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 26,
