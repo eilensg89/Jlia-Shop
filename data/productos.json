@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796153025458"
+    "updatedAt": "1796153058188"
   },
   "productos": [
     {
@@ -1162,7 +1162,7 @@
       "categoria": "Conjuntos de Leggings",
       "subcategoria": "One Size: S/M Incluye: Legging, top y chaqueta",
       "nombre": "Conjunto Deportivo de 3 Piezas",
-      "precio": 40,
+      "precio": 38,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-039-1787152332334-1.jpeg"
@@ -1189,7 +1189,7 @@
         "one size: s/m incluye: legging, top y chaqueta"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 32,
