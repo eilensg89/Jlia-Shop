@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796420679120"
+    "updatedAt": "1796420705546"
   },
   "productos": [
     {
@@ -2221,7 +2221,7 @@
       "categoria": "Conjuntos Casuales",
       "subcategoria": "Talla única S/M",
       "nombre": "Conjunto play de vestir",
-      "precio": 32,
+      "precio": 30,
       "colores": "Negro",
       "imagenes": [
         "assets/productos/uploads/con-099-1791752433005-1.jpeg",
@@ -2243,7 +2243,7 @@
         "negro"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 28,
