@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796420432057"
+    "updatedAt": "1796420476570"
   },
   "productos": [
     {
@@ -1433,7 +1433,7 @@
       "categoria": "Conjuntos Casuales",
       "subcategoria": "One Size: S/M/L",
       "nombre": "Conjunto Casual de Pantalón",
-      "precio": 40,
+      "precio": 38,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-052-1787162399645-4.jpeg"
@@ -1454,7 +1454,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 32,
