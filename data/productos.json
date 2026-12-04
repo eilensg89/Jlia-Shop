@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796420631753"
+    "updatedAt": "1796420658773"
   },
   "productos": [
     {
@@ -1791,7 +1791,7 @@
       "categoria": "Conjuntos Casuales",
       "subcategoria": "Talla disponible  S",
       "nombre": "Conjunto pata ancha top corto",
-      "precio": 38,
+      "precio": 36,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-075-1789761359297-1.jpeg"
@@ -1817,7 +1817,7 @@
         "talla disponible  s"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 35,
