@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796420276587"
+    "updatedAt": "1796420358339"
   },
   "productos": [
     {
@@ -1364,7 +1364,7 @@
       "categoria": "Conjuntos Casuales",
       "subcategoria": "Talla disponible:S",
       "nombre": "Conjunto Cargo de Pantalón Ancho",
-      "precio": 40,
+      "precio": 38,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-047-1787158988716-1.jpeg"
@@ -1386,7 +1386,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 35,
