@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796153247796"
+    "updatedAt": "1796420148181"
   },
   "productos": [
     {
@@ -1749,41 +1749,6 @@
         "descuento": 0,
         "precioOferta": 26,
         "etiqueta": "OFERTA"
-      }
-    },
-    {
-      "codigo": "VES-007",
-      "carpeta": "VES-007",
-      "categoria": "Vestidos",
-      "subcategoria": "Tallas disponibles:S y M",
-      "nombre": "Vestidos largos con sudadera",
-      "precio": 38,
-      "colores": "Disponibilidad en fotos",
-      "imagenes": [
-        "assets/productos/uploads/ves-007-1788813875926-1.jpeg"
-      ],
-      "destacado": false,
-      "estado": "Activo",
-      "descripcion": "Consulta por WhatsApp la disponibilidad actual de colores, tallas y modelos.",
-      "palabrasClave": [
-        "vestidos",
-        "vestidos largos con sudadera",
-        "tallas disponibles:s y m",
-        "vestido",
-        "dress",
-        "largos",
-        "sudadera",
-        "tallas",
-        "disponibles:s",
-        "disponibilidad",
-        "fotos"
-      ],
-      "promocion": {
-        "activa": false,
-        "tipo": "porcentaje",
-        "descuento": 0,
-        "precioOferta": null,
-        "etiqueta": ""
       }
     },
     {
