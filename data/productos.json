@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796420358339"
+    "updatedAt": "1796420432057"
   },
   "productos": [
     {
@@ -1399,7 +1399,7 @@
       "categoria": "Conjuntos Casuales",
       "subcategoria": "One Size: S/M",
       "nombre": "Conjunto Sporty de 2 Piezas",
-      "precio": 40,
+      "precio": 38,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-050-1787162138126-1.jpeg"
@@ -1420,7 +1420,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 32,
