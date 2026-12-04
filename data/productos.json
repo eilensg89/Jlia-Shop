@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "1796420576445"
+    "updatedAt": "1796420605625"
   },
   "productos": [
     {
@@ -1612,7 +1612,7 @@
       "categoria": "Conjuntos Casuales",
       "subcategoria": "One Size: S/M",
       "nombre": "Conjunto Casual Wide Leg",
-      "precio": 40,
+      "precio": 38,
       "colores": "Disponibilidad en fotos",
       "imagenes": [
         "assets/productos/uploads/con-063-1787972525859-1.jpeg"
@@ -1634,7 +1634,7 @@
         "fotos"
       ],
       "promocion": {
-        "activa": true,
+        "activa": false,
         "tipo": "precio",
         "descuento": 0,
         "precioOferta": 35,
